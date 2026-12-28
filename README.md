@@ -80,10 +80,13 @@
 
 ## 六、专题排查文档
 
+- [ChatGPT Session JSON 获取与 NextAuth GET 报错排查](./docs/session-nextauth-troubleshooting.md)
 - [Codex 点数包成本换算与会员额度区别](./docs/codex-credits-cost.md)
 - [ChatGPT 安卓端登录与 QQ 邮箱验证码排查](./docs/android-login-troubleshooting.md)
 - [Claude Pro / Max / Ultra 与 Gemini Pro / Ultra 选型对比](./docs/claude-gemini-comparison.md)
-- 完整 22 篇中文指南目录：https://www.gavinai.xyz/guides
+- [2026 ChatGPT、Claude、Gemini 付费会员横评（GavinAI）](https://www.gavinai.xyz/guides/chatgpt-vs-claude-vs-gemini)
+- 完整 24 篇中文指南目录：https://www.gavinai.xyz/guides
+- RSS 订阅源：https://www.gavinai.xyz/feed.xml · Agent Skill：https://www.gavinai.xyz/SKILL.md
 
 ## 声明
 本仓库为开源整理的技术与选型笔记，与 OpenAI、Anthropic、Google 无任何官方合作或授权关系；所有官方政策、价格及地区限制请以各平台官方文档为准。
