@@ -78,14 +78,17 @@
 
 ---
 
-## 六、专题排查文档
+## 六、专题排查文档与免费工具
 
+- [免费 AI 订阅选型与费用计算器（Plus / Pro / Codex / Claude / Gemini 省钱测算）](https://www.gavinai.xyz/tools/cost-calculator)
+- [ChatGPT Team 拼车与个人 Plus / Pro 风险对比](./docs/team-vs-plus-pro.md)
 - [ChatGPT Session JSON 获取与 NextAuth GET 报错排查](./docs/session-nextauth-troubleshooting.md)
 - [Codex 点数包成本换算与会员额度区别](./docs/codex-credits-cost.md)
 - [ChatGPT 安卓端登录与 QQ 邮箱验证码排查](./docs/android-login-troubleshooting.md)
 - [Claude Pro / Max / Ultra 与 Gemini Pro / Ultra 选型对比](./docs/claude-gemini-comparison.md)
+- [Grok Plus / SuperGrok 与 Heavy 订阅说明（GavinAI）](https://www.gavinai.xyz/guides/grok-supergrok-subscription-guide)
 - [2026 ChatGPT、Claude、Gemini 付费会员横评（GavinAI）](https://www.gavinai.xyz/guides/chatgpt-vs-claude-vs-gemini)
-- 完整 24 篇中文指南目录：https://www.gavinai.xyz/guides
+- 完整 26 篇中文指南目录：https://www.gavinai.xyz/guides
 - RSS 订阅源：https://www.gavinai.xyz/feed.xml · Agent Skill：https://www.gavinai.xyz/SKILL.md
 
 ## 声明
