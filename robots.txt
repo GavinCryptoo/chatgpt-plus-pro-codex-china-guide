@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gavincryptoo.github.io/chatgpt-plus-pro-codex-china-guide/sitemap.xml
