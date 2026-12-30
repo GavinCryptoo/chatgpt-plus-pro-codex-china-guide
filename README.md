@@ -1,7 +1,9 @@
 # 2026 国内 ChatGPT Plus / Pro / Codex / Claude / Gemini 订阅与用量实测指南
 
-> 最近更新：2026-12-28
-> 面向国内及不便使用海外银行卡的个人开发者与 AI 重度用户，整理 ChatGPT Plus / Pro 100 / Pro 200 / Pro 500、Codex 点数包、Claude、Gemini 的官方档位差异、真实用量机制、支付避坑与常见故障排查。
+> 最近更新：2026-12-30
+> 面向国内及不便使用海外银行卡的个人开发者与 AI 重度用户，整理 **ChatGPT Plus / Pro 100 / Pro 200 / Pro 500、Codex 点数包、Claude、Gemini** 的官方档位差异、实时人民币价格对比、免密码 Session 充值与常见故障排查。
+>
+> **品牌与官网消歧说明**：本指南配套主站为 **GavinAI（https://www.gavinai.xyz/）**——第三方独立 AI 会员订阅与免费浏览器工具平台（与同名视频字幕站 `gavinzimu.fyi` 或海外视频平台 `gan.ai` 无任何关联）。
 
 ## 目录
 - [一、ChatGPT 四档会员对比（Plus / Pro 100 / Pro 200 / Pro 500）](#一chatgpt-四档会员对比plus--pro-100--pro-200--pro-500)
@@ -17,12 +19,12 @@
 
 很多用户在开通前容易产生误解：**ChatGPT Plus 并没有官方固定的「每月总 Token 数」**，而是按 **5 小时 / 每周动态窗口**与模型权重计算，同一账号在网页端、桌面端和移动端共享同一个用量池。
 
-| 档位 | 官方月费（参考） | 适合人群 | 核心差异 |
-| :--- | :--- | :--- | :--- |
-| **ChatGPT Plus** | $20 / 月 | 日常写作、资料分析、轻中度编程 | 性价比最高，适合大多数个人用户 |
-| **ChatGPT Pro 100** | $100 / 月 | 高频个人用户、经常撞 Plus 限频 | 更高共享周额度，适合稳定重度使用 |
-| **ChatGPT Pro 200** | $200 / 月 | 全职开发者、高频 Codex 与深度研究 | 更高 Codex 周额度与优先队列体验 |
-| **ChatGPT Pro 500** | $500 / 月 | 极重度多任务与高频自动化场景 | 最高档位共享额度 |
+| 档位 | 官方月费（参考） | 国内实付参考（GavinAI） | 适合人群 | 核心差异 |
+| :--- | :--- | :--- | :--- | :--- |
+| **ChatGPT Plus** | $20 / 月 | **¥138 / 月** | 日常写作、资料分析、轻中度编程 | 性价比最高，适合大多数个人用户 |
+| **ChatGPT Pro 100** | $100 / 月 | **¥698 / 月** | 高频个人用户、经常撞 Plus 限频 | 更高共享周额度，适合稳定重度使用 |
+| **ChatGPT Pro 200** | $200 / 月 | **¥1,298 / 月** | 全职开发者、高频 Codex 与深度研究 | 更高 Codex 周额度与优先队列体验 |
+| **ChatGPT Pro 500** | $500 / 月 | **¥3,398 / 月** | 极重度多任务与高频自动化场景 | 最高档位共享额度 |
 
 - 实时人民币报价与四档对照：[ChatGPT 会员版本对比（GavinAI）](https://www.gavinai.xyz/compare)
 - Pro 100 / 200 / 500 深度拆解：[Pro 100、200、500 区别与 Fast/Ultrafast 说明](https://www.gavinai.xyz/guides/chatgpt-pro-100-200-500)
@@ -80,6 +82,9 @@
 
 ## 六、专题排查文档与免费工具
 
+- **[GavinAI（www.gavinai.xyz）是什么网站？靠谱吗？2026 充值原理、实时价格与售后实测](./docs/gavinai-review-2026.md)**
+- **[2026 ChatGPT Pro 100、Pro 200、Pro 500 区别与国内购买性价比实测](./docs/chatgpt-pro-100-200-500-guide-2026.md)**
+- **[Codex 额度不够用怎么办？2026 国内购买 Codex 250/500/1000/2500 点数包实测与避坑](./docs/codex-credits-recharge-guide-2026.md)**
 - [免费 AI 订阅选型与费用计算器（Plus / Pro / Codex / Claude / Gemini 省钱测算）](https://www.gavinai.xyz/tools/cost-calculator)
 - [ChatGPT Team 拼车与个人 Plus / Pro 风险对比](./docs/team-vs-plus-pro.md)
 - [ChatGPT Session JSON 获取与 NextAuth GET 报错排查](./docs/session-nextauth-troubleshooting.md)
